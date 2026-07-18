@@ -1,0 +1,33 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Builds
+dist/
+**/dist/
+build/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Server dumps / local archives (not app source)
+_vps-root-dump/
+*.tar.gz
+
+# Uploads / runtime backups on server
+backend/uploads/
+backend/backups/
+_backups/
+
+# Local restore helpers (generated artifacts stay in backups/)
+database/backups/fix_backup_datetimes.py
